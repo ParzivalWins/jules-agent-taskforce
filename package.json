@@ -1,0 +1,12 @@
+{
+  "name": "jules-agent-taskforce",
+  "version": "1.0.0",
+  "description": "Autonomous six-agent orchestration framework on Google Jules",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint src/ --ext .ts,.tsx",
+    "build": "tsc"
+  },
+  "keywords": ["jules", "agents", "mcp", "watchos", "automation"],
+  "license": "MIT"
+}
